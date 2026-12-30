@@ -1,0 +1,81 @@
+{
+  "name": "GEORGIA CNR",
+  "outro_tag": "BULLDOGS NEWS EVERY DAY",
+  "editorial": "news",
+  "clip_offset": 61,
+  "team": "Georgia Bulldogs",
+  "nickname": "Bulldogs",
+  "league": "NCAA",
+  "sport": "football",
+  "venue": "Sanford Stadium",
+  "sources": "ESPN, The Athletic, DawgNation, AJC",
+  "hashtags": "#GoDawgs #UGA #GeorgiaBulldogs",
+  "roster": [
+    "Kirby Smart",
+    "Gunner Stockton",
+    "Ryan Puglisi",
+    "Nate Frazier",
+    "Chauncey Bowens",
+    "Dante Dowdell",
+    "Dwight Phillips Jr.",
+    "Lawson Luckie",
+    "Elyiss Williams",
+    "Ethan Barbour",
+    "London Humphreys",
+    "Isiah Canion",
+    "Earnest Greene",
+    "Dontrell Glover",
+    "Drew Bobo",
+    "Elijah Griffin",
+    "Xzavier McLeod",
+    "Jordan Hall",
+    "Chris Cole",
+    "Raylen Wilson",
+    "Ellis Robinson IV",
+    "KJ Bolden"
+  ],
+  "tts_engine": "eleven",
+  "eleven_voice_id": "",
+  "palette": {
+    "primary": [
+      186,
+      12,
+      47
+    ],
+    "secondary": [
+      158,
+      162,
+      162
+    ],
+    "ink": [
+      14,
+      12,
+      14
+    ]
+  },
+  "hook_cut": 2.8,
+  "body_cut": 3.4,
+  "photo_zoom": 0.08,
+  "overlay_kinds": [
+    "speech",
+    "lower3",
+    "comic",
+    "chat"
+  ],
+  "overlay_every_sec": 25,
+  "bounce": true,
+  "thumb_engine": "none",
+  "auto_photos": false,
+  "scene_words": {
+    "qb": "stockton puglisi",
+    "play": "frazier bowens dowdell",
+    "catch": "luckie humphreys canion",
+    "stadium": "sanford athens hedges",
+    "coach": "kirby smart",
+    "crowd": "dawgs nation",
+    "fans": "dawgs"
+  },
+  "scene_prompts": {
+    "fans": "football fans wearing red and black jerseys"
+  }
+}
